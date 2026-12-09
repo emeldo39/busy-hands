@@ -1,6 +1,6 @@
 (function () {
   // 1) Create a form at formspree.io, 2) paste its endpoint below (looks like https://formspree.io/f/abcdwxyz).
-  var FORM_URL = window.BH_FORM_URL || "https://formspree.io/f/mvkrogdg";
+  var FORM_URL = window.BH_FORM_URL || "https://formspree.io/f/YOUR_FORM_ID";
   var form = document.getElementById("signup");
   if (!form) return;
   var msg = document.getElementById("f-msg"),

@@ -842,3 +842,16 @@ h3 {
   border: 2px solid var(--ink);
   background: linear-gradient(90deg, var(--ink) 50%, transparent 50%);
 }
+.shot .screen.shotimg {
+  padding: 0;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  min-height: 190px;
+}
+.shotimg img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
